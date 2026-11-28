@@ -365,8 +365,8 @@
         "flood_date": "27/10/2026",
         "flood_source": "מראה עיניים",
         "name": "גבי ימין",
-        "status": "מלא",
-        "date": "05/11/2026",
+        "status": "מצב המים כבר לא משהו, בתוך המערה מלא אבל מריח עומד",
+        "date": "28/11/2026",
         "source": "",
         "source2": "",
         "notes": ""
@@ -492,7 +492,7 @@
         "flood_source": "מראה עיניים",
         "name": "עין ירקעם",
         "status": "מלא",
-        "date": "05/11/2026",
+        "date": "28/11/2026",
         "source": "",
         "source2": "",
         "notes": ""
@@ -513,7 +513,7 @@
         "flood_source": "",
         "name": "גב חתירה",
         "status": "יש מים",
-        "date": "27/11/2026",
+        "date": "28/11/2026",
         "source": "https://www.facebook.com/groups/myisrael100/posts/30432285003026717/?comment_id=30432362999685584",
         "source2": "",
         "notes": ""
