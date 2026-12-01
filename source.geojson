@@ -572,10 +572,10 @@
       "type": "Feature",
       "properties": {
         "stream": "צרור",
-        "flood_date": "",
-        "flood_source": "",
+        "flood_date": "30/11/2026",
+        "flood_source": "מראה עיניים",
         "name": "גב צרור",
-        "status": "",
+        "status": "ריק",
         "date": "",
         "source": "",
         "source2": "",
