@@ -47,7 +47,7 @@
       "type": "Feature",
       "properties": {
         "stream": "מזין",
-        "flood_date": "",
+        "flood_date": "07/11/2026",
         "flood_source": "",
         "name": "",
         "status": "",
@@ -404,7 +404,7 @@
       "type": "Feature",
       "properties": {
         "stream": "זרחן",
-        "flood_date": "",
+        "flood_date": "27/10/2026",
         "flood_source": "",
         "name": "גב זרחן",
         "status": "",
@@ -785,7 +785,7 @@
         "flood_date": "27/10/2026",
         "flood_source": "ווצאפ",
         "name": "גב חולית",
-        "status": "",
+        "status": "מלא ",
         "date": "",
         "source": "",
         "source2": "",
@@ -1097,8 +1097,8 @@
       "type": "Feature",
       "properties": {
         "stream": "ברק",
-        "flood_date": "",
-        "flood_source": "",
+        "flood_date": "07/12/2026",
+        "flood_source": "יבש. מראה עינים",
         "name": "גבי ורדית",
         "status": "",
         "date": "",
