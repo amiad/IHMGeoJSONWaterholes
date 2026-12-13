@@ -949,7 +949,7 @@
     {
       "type": "Feature",
       "properties": {
-        "stream": "ספיר",
+        "stream": "צופר",
         "flood_date": "",
         "flood_source": "",
         "name": "גב צופר",
@@ -970,7 +970,7 @@
     {
       "type": "Feature",
       "properties": {
-        "stream": "צופר",
+        "stream": "חיון",
         "flood_date": "",
         "flood_source": "",
         "name": "גבי חיון",
@@ -991,7 +991,7 @@
     {
       "type": "Feature",
       "properties": {
-        "stream": "חיון",
+        "stream": "כרכום",
         "flood_date": "",
         "flood_source": "",
         "name": "גב כרכום",
@@ -1012,7 +1012,7 @@
     {
       "type": "Feature",
       "properties": {
-        "stream": "כרכום",
+        "stream": "יחם",
         "flood_date": "",
         "flood_source": "",
         "name": "גב יחם",
@@ -1033,7 +1033,7 @@
     {
       "type": "Feature",
       "properties": {
-        "stream": "יחם",
+        "stream": "שגיא",
         "flood_date": "",
         "flood_source": "",
         "name": "הקניון הלבן",
@@ -1054,7 +1054,7 @@
     {
       "type": "Feature",
       "properties": {
-        "stream": "שגיא",
+        "stream": "פארן",
         "flood_date": "",
         "flood_source": "",
         "name": "גבי פארן",
@@ -1075,7 +1075,7 @@
     {
       "type": "Feature",
       "properties": {
-        "stream": "פארן",
+        "stream": "ברק",
         "flood_date": "",
         "flood_source": "",
         "name": "גבי ברק",
@@ -1096,12 +1096,12 @@
     {
       "type": "Feature",
       "properties": {
-        "stream": "ברק",
-        "flood_date": "07/12/2026",
-        "flood_source": "יבש. מראה עינים",
+        "stream": "ורדית",
+        "flood_date": "",
+        "flood_source": "מראה עיניים",
         "name": "גבי ורדית",
-        "status": "",
-        "date": "",
+        "status": "יבש",
+        "date": "07/12/2026",
         "source": "",
         "source2": "",
         "notes": ""
@@ -1117,7 +1117,7 @@
     {
       "type": "Feature",
       "properties": {
-        "stream": "ורדית",
+        "stream": "עשוש",
         "flood_date": "",
         "flood_source": "",
         "name": "",
@@ -1138,7 +1138,7 @@
     {
       "type": "Feature",
       "properties": {
-        "stream": "צניפים",
+        "stream": "",
         "flood_date": "",
         "flood_source": "",
         "name": "",
